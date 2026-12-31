@@ -1,0 +1,15 @@
+name: Eval regression
+description: A metric fell below its threshold
+labels: [bug, evals]
+body:
+  - type: input
+    id: metric
+    attributes: {label: Metric, placeholder: retrieval.hybrid_graph.recall@5}
+    validations: {required: true}
+  - type: input
+    id: values
+    attributes: {label: Before -> after, placeholder: "0.946 -> 0.893"}
+    validations: {required: true}
+  - type: textarea
+    id: suspect
+    attributes: {label: Suspected change (commit or PR)}

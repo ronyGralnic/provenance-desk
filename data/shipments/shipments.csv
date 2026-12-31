@@ -1,0 +1,31 @@
+cargo_id,date,exporter,declared_origin,port_of_lading,port_of_discharge,consignee,net_weight_kg,packaging,v_content_pct,lump_size_mm
+S24-001,2024-03-15,Bohemia Ferroalloys a.s.,CZ,Rotterdam,Houston,Gulfcoast Alloy Trading LLC,21000,steel drums 250 kg,80,10-50
+S24-002,2024-04-15,Bohemia Ferroalloys a.s.,CZ,Rotterdam,Houston,Gulfcoast Alloy Trading LLC,22000,steel drums 250 kg,80,10-50
+S24-003,2024-05-15,Bohemia Ferroalloys a.s.,CZ,Rotterdam,Houston,Gulfcoast Alloy Trading LLC,20000,steel drums 250 kg,80,10-50
+S24-004,2024-06-15,Bohemia Ferroalloys a.s.,CZ,Rotterdam,Houston,Gulfcoast Alloy Trading LLC,21000,steel drums 250 kg,80,10-50
+S24-005,2024-07-15,Bohemia Ferroalloys a.s.,CZ,Rotterdam,Houston,Gulfcoast Alloy Trading LLC,22000,steel drums 250 kg,80,10-50
+S24-006,2024-08-15,Bohemia Ferroalloys a.s.,CZ,Rotterdam,Houston,Gulfcoast Alloy Trading LLC,20000,steel drums 250 kg,80,10-50
+S24-007,2024-09-15,Bohemia Ferroalloys a.s.,CZ,Rotterdam,Houston,Gulfcoast Alloy Trading LLC,21000,steel drums 250 kg,80,10-50
+S24-008,2024-10-15,Bohemia Ferroalloys a.s.,CZ,Rotterdam,Houston,Gulfcoast Alloy Trading LLC,22000,steel drums 250 kg,80,10-50
+S26-001,2026-01-06,UNKNOWN,NL,Rotterdam,Houston,Gulfcoast Alloy Trading LLC,21000,steel drums 250 kg,80,10-50
+S26-002,2026-01-07,Alpine Vantage Metals AG,DE,Hamburg,Houston,Gulfcoast Alloy Trading LLC,22000,steel drums 250 kg,80,10-50
+S26-003,2026-02-08,UNKNOWN,NL,Rotterdam,Houston,UNKNOWN,20000,steel drums 250 kg,80,10-50
+S26-004,2026-02-09,UNKNOWN,NL,Rotterdam,New Orleans,Gulfcoast Alloy Trading LLC,21000,steel drums 250 kg,80,10-50
+B26-001,2026-02-20,Serra Vanádio S.A.,BR,Santos,Baltimore,Lakeshore Steel Corp,24000,big bags 1000 kg,78,5-40
+S26-005,2026-03-10,UNKNOWN,NL,Rotterdam,Houston,Gulfcoast Alloy Trading LLC,22000,steel drums 250 kg,80,10-50
+S26-006,2026-03-11,UNKNOWN,NL,Rotterdam,Houston,UNKNOWN,20000,steel drums 250 kg,80,10-50
+S26-007,2026-04-12,Alpine Vantage Metals AG,DE,Hamburg,Houston,Gulfcoast Alloy Trading LLC,21000,steel drums 250 kg,80,10-50
+S26-008,2026-04-13,UNKNOWN,NL,Rotterdam,New Orleans,Gulfcoast Alloy Trading LLC,22000,steel drums 250 kg,80,10-50
+B26-002,2026-04-20,Serra Vanádio S.A.,BR,Santos,Baltimore,Lakeshore Steel Corp,24000,big bags 1000 kg,78,5-40
+S26-009,2026-05-14,UNKNOWN,NL,Rotterdam,Houston,UNKNOWN,20000,steel drums 250 kg,80,10-50
+S26-010,2026-05-15,UNKNOWN,NL,Rotterdam,Houston,Gulfcoast Alloy Trading LLC,21000,steel drums 250 kg,80,10-50
+S26-011,2026-06-16,UNKNOWN,NL,Rotterdam,Houston,Gulfcoast Alloy Trading LLC,22000,steel drums 250 kg,80,10-50
+S26-012,2026-06-17,UNKNOWN,NL,Rotterdam,New Orleans,UNKNOWN,20000,steel drums 250 kg,80,10-50
+B26-003,2026-06-20,Serra Vanádio S.A.,BR,Santos,Baltimore,Lakeshore Steel Corp,24000,big bags 1000 kg,78,5-40
+S26-013,2026-07-18,Alpine Vantage Metals AG,DE,Hamburg,Houston,Gulfcoast Alloy Trading LLC,21000,steel drums 250 kg,80,10-50
+S26-014,2026-07-19,UNKNOWN,NL,Rotterdam,Houston,Gulfcoast Alloy Trading LLC,22000,steel drums 250 kg,80,10-50
+S26-015,2026-08-20,UNKNOWN,NL,Rotterdam,Houston,UNKNOWN,20000,steel drums 250 kg,80,10-50
+B26-004,2026-08-20,Serra Vanádio S.A.,BR,Santos,Baltimore,Lakeshore Steel Corp,24000,big bags 1000 kg,78,5-40
+S26-016,2026-08-21,UNKNOWN,NL,Rotterdam,New Orleans,Gulfcoast Alloy Trading LLC,21000,steel drums 250 kg,80,10-50
+S26-017,2026-09-22,UNKNOWN,NL,Rotterdam,Houston,Gulfcoast Alloy Trading LLC,22000,steel drums 250 kg,80,10-50
+S26-018,2026-09-23,UNKNOWN,NL,Rotterdam,Houston,UNKNOWN,20000,steel drums 250 kg,80,10-50

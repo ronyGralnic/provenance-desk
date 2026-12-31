@@ -1,0 +1,12 @@
+country,produces_fev,produces_v2o5,note
+CN,True,True,"largest producer, mostly domestic consumption"
+RU,True,True,largest exporter of V2O5
+ZA,True,True,slag and primary mining
+BR,True,True,integrated miner
+CZ,True,False,"one smelter, imports V2O5"
+AT,True,False,"one smelter, South African V2O5 and catalysts"
+NL,False,False,no FeV smelting; port and transit hub
+DE,False,False,no FeV smelting
+SI,False,False,transit for Austrian exports
+CA,True,False,smelting from imported oxide
+US,False,False,importer

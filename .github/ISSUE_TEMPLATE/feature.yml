@@ -1,0 +1,18 @@
+name: Feature
+description: A planned piece of work
+labels: [enhancement]
+body:
+  - type: textarea
+    id: goal
+    attributes: {label: Goal, description: "What will work when this is done?"}
+    validations: {required: true}
+  - type: textarea
+    id: acceptance
+    attributes: {label: Acceptance criteria, value: "- [ ] \n- [ ] "}
+    validations: {required: true}
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [ingest, retrieval, graph, screening, agents, security, mcp, api, web, evals, ops]
+    validations: {required: true}

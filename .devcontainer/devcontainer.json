@@ -1,0 +1,22 @@
+{
+  "name": "provenance-desk",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {"version": "22"},
+    "ghcr.io/devcontainers/features/github-cli:1": {},
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "postCreateCommand": "pip install uv && uv sync && cd web && npm ci",
+  "forwardPorts": [3000, 8000, 8100],
+  "portsAttributes": {
+    "3000": {"label": "web"},
+    "8000": {"label": "api"},
+    "8100": {"label": "mcp"}
+  },
+  "customizations": {
+    "vscode": {"extensions": ["charliermarsh.ruff", "ms-python.python", "ms-playwright.playwright"]}
+  },
+  "secrets": {
+    "ANTHROPIC_API_KEY": {"description": "Only for live runs; offline mode needs no key."}
+  }
+}

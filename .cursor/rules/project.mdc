@@ -1,0 +1,11 @@
+---
+description: Project-wide rules for provenance-desk
+alwaysApply: true
+---
+- Python 3.12, `uv run` for everything; never `pip install` into the venv.
+- Run `uv run ruff check`, `uv run mypy`, `uv run pytest -q` before proposing a commit.
+- All tests must pass offline: no network, no API keys (`PROVDESK_LLM=scripted`).
+- Demo data is synthetic and fictional. Never add real people or real companies to data/.
+- Dossier wording states facts and links only; never intent or guilt.
+- Every new tool needs: an entry in `security/acs.py TOOL_PERMISSIONS`, a test, an AgBOM entry.
+- Secrets only from environment variables; never log tokens, signed URLs or requestState.

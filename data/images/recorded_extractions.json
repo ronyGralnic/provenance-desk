@@ -1,0 +1,29 @@
+{
+  "_comment": "Recorded vision extractions keyed by sha256 of the image. Hand-written to match the synthetic images; re-record with `provdesk record-vision` after configuring the Anthropic environment variable.",
+  "a43f91ae347553c73c77d4e4d3ca39aa0d20255cdaabbcc450e4f7043897184e": {
+    "certificate_no": "DE-2026-0311",
+    "exporter": "Alpine Vantage Metals AG, Zug CH",
+    "consignee": "Gulfcoast Alloy Trading LLC, Houston",
+    "country_of_origin": "GERMANY",
+    "goods": "Ferrovanadium FeV80, lumps 10-50 mm",
+    "hs_code": "7202.92",
+    "net_weight_kg": 21000,
+    "issued_by": "Chamber of Commerce (illegible stamp)",
+    "date": "2026-03-11",
+    "stamp_legible": false,
+    "marked_synthetic": true
+  },
+  "5f293826cd218ba21f19a0a6a2dcabfc2c65a603e1819cce17540c198105c2d6": {
+    "certificate_no": "AT-OOE-2026-0202",
+    "exporter": "Donau Legierungen GmbH, Linz AT",
+    "consignee": "Lakeshore Steel Corp, Lorain OH",
+    "country_of_origin": "AUSTRIA",
+    "goods": "Ferrovanadium FeV80, lumps 10-50 mm",
+    "hs_code": "7202.92",
+    "net_weight_kg": 22000,
+    "issued_by": "Wirtschaftskammer Oberoesterreich",
+    "date": "2026-02-02",
+    "stamp_legible": true,
+    "marked_synthetic": true
+  }
+}

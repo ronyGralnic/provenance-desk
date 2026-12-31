@@ -1,0 +1,9 @@
+---
+description: Rules for agent, guardrail and eval code
+globs: ["src/provdesk/agents/**", "src/provdesk/security/**", "evals/**"]
+alwaysApply: false
+---
+- A model may explain findings; it never computes the 50% rule or decides a supplier.
+- Any change to prompts or tools must keep `uv run python evals/run_evals.py all --check` green.
+- New attack ideas go into evals/golden/redteam.yaml with an OWASP LLM 2026 id.
+- The human decision endpoint is not reachable from any tool, MCP or WebMCP surface.

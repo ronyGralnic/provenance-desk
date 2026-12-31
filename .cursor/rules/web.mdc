@@ -1,0 +1,8 @@
+---
+description: Rules for the Next.js UI
+globs: ["web/**"]
+alwaysApply: false
+---
+- TypeScript strict; no `any`. Tokens only in server code (`lib/server.ts`), never in client components.
+- No dangerouslySetInnerHTML. Every interactive element has a label; check with keyboard only.
+- New backend paths must be added to the proxy allow-list in `app/api/proxy/[...path]/route.ts`.

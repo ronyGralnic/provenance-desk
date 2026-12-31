@@ -1,0 +1,87 @@
+[project]
+name = "provenance-desk"
+version = "0.1.0"
+description = "Supply-chain provenance and sanctions-exposure desk for ferro-alloy buyers: graph + hybrid RAG + multi-agent investigations with evals."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "anthropic>=2.23,<3",
+  "openai-agents>=0.28,<0.29",
+  "chromadb>=1.5.9,<1.6",
+  "bm25s>=0.3.17,<0.4",
+  "networkx>=3.7,<4",
+  "rapidfuzz>=3.14,<4",
+  "duckdb>=2.0,<3",
+  "httpx>=0.28,<0.30",
+  "pydantic>=2.12,<3",
+  "pyyaml>=6.0.3,<7",
+  "fastapi>=0.168,<0.169",
+  "uvicorn>=0.58,<0.59",
+  "sse-starlette>=4.0,<5",
+  "mcp>=2.4,<2.5",
+  "opentelemetry-sdk>=1.46,<2",
+  "opentelemetry-exporter-otlp-proto-http>=1.46,<2",
+  "pypdf>=7.4,<8",
+  "pillow>=13,<14",
+]
+
+[project.scripts]
+provdesk = "provdesk.cli:main"
+
+[dependency-groups]
+dev = [
+  "pytest>=9.2,<10",
+  "pytest-cov>=7,<8",
+  "ruff>=0.17.8,<0.18",
+  "mypy>=2.5,<3",
+  "types-pyyaml>=6.0.12",
+]
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/provdesk"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "SIM", "RUF"]
+# E501: the formatter wraps code; long strings and SQL stay readable on one line.
+ignore = ["S101", "E501", "RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S105", "S106", "S108"]
+"scripts/**" = ["S311"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unused_ignores = true
+mypy_path = "src"
+packages = ["provdesk"]
+
+[[tool.mypy.overrides]]
+module = ["bm25s.*", "chromadb.*", "networkx.*", "agents.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+markers = [
+  "live: needs real API keys and network (skipped by default)",
+]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.coverage.run]
+source = ["provdesk"]
+branch = true
+
+[tool.coverage.report]
+fail_under = 80
+show_missing = true
+skip_covered = true

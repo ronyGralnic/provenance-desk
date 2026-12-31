@@ -1,0 +1,28 @@
+{
+  "dataset": "provdesk-demo-sanctions",
+  "synthetic": true,
+  "notice": "Fictional sanctions entries shaped like consolidated lists (OFAC SDN, UK, EU, Ukraine NSDC). Use the OpenSanctions connector for real screening.",
+  "targets": [
+    {"id": "sx-ofac-0001", "schema": "Company", "name": "Ural Ferrous Combine PJSC", "aliases": ["Uralsky Ferrous Combine", "Ural Ferrous Combine", "Уральский ферросплавный комбинат"], "country": "RU",
+     "programs": [{"authority": "US-OFAC", "list": "SDN", "program": "RUSSIA-EO14024", "listed": "2024-02-23"}]},
+    {"id": "sx-ofac-0002", "schema": "Company", "name": "Oka Vanadium Refinery LLC", "aliases": ["Vanadiy-Oka", "Ванадий-Ока", "OOO Vanadiy Oka"], "country": "RU",
+     "programs": [{"authority": "US-OFAC", "list": "SDN", "program": "RUSSIA-EO14024", "listed": "2024-02-23"}]},
+    {"id": "sx-uk-0003", "schema": "Company", "name": "Ferrum Holdings Plc", "aliases": ["Ferrum Plc", "Ferrum Group"], "country": "GB",
+     "programs": [{"authority": "UK-OFSI", "list": "Consolidated", "program": "Russia", "listed": "2022-05-05"},
+                  {"authority": "EU", "list": "FSF", "program": "269/2014", "listed": "2025-02-24"}]},
+    {"id": "sx-uk-0004", "schema": "Person", "name": "Arkady Voronin", "aliases": ["Аркадий Воронин", "Arkadiy Voronin", "A. Voronin"], "country": "RU",
+     "programs": [{"authority": "UK-OFSI", "list": "Consolidated", "program": "Russia", "listed": "2022-03-10"},
+                  {"authority": "EU", "list": "FSF", "program": "269/2014", "listed": "2022-03-15"}]},
+    {"id": "sx-ofac-0005", "schema": "Company", "name": "TransRail Logistics PJSC", "aliases": ["TransRail", "PAO TransRail"], "country": "RU",
+     "programs": [{"authority": "US-OFAC", "list": "SDN", "program": "DPRK3", "listed": "2023-05-19"},
+                  {"authority": "EU", "list": "FSF", "program": "269/2014", "listed": "2023-06-23"}]},
+    {"id": "sx-ua-0006", "schema": "Person", "name": "Sergei Lomov", "aliases": ["Сергей Ломов", "Sergey Lomov", "Serhii Lomov"], "country": "RU",
+     "programs": [{"authority": "UA-NSDC", "list": "Sanctions", "program": "Russia", "listed": "2024-07-01"}]},
+    {"id": "sx-ofac-0007", "schema": "Company", "name": "Bohemian Ferro Trade LLC", "aliases": ["OOO Bogemskaya Ferro"], "country": "RU",
+     "programs": [{"authority": "US-OFAC", "list": "SDN", "program": "RUSSIA-EO14024", "listed": "2025-01-10"}]},
+    {"id": "sx-eu-0008", "schema": "Company", "name": "Alpen Vantage Holding Ltd", "aliases": ["Alpen Vantage"], "country": "CY",
+     "programs": [{"authority": "EU", "list": "FSF", "program": "269/2014", "listed": "2025-12-16"}]},
+    {"id": "sx-ofac-0009", "schema": "Company", "name": "Okavango Bulk Minerals FZE", "aliases": ["Okavango Minerals"], "country": "AE",
+     "programs": [{"authority": "US-OFAC", "list": "SDN", "program": "RUSSIA-EO14024", "listed": "2025-06-12"}]}
+  ]
+}
